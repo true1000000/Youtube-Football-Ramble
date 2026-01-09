@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:castbox="http://castbox.fm/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     version="2.0">
+    <channel>
+        <atom:link href="http://rss.castbox.fm/everest/fd07c3070966482e82ad49be8e72b0b6.xml" type="application/rss+xml" rel="self"/>
+        <copyright></copyright>
+        <link>https://castbox.fm/ch/2539477</link>
+        <language>en</language>
+
+        <title>Football Frenzzy</title>
+        <description><![CDATA[A podcast about all things football. Tactics, transfers, formations, managers, players, analysis, news, teams, featuring my own opinion.]]></description>
+        <castbox:uid>681b7d53f42846f7826eb8cbbce3ed77</castbox:uid>
+        <castbox:pid>2539477</castbox:pid>
+        <castbox:type></castbox:type>
+
+        <itunes:summary><![CDATA[A podcast about all things football. Tactics, transfers, formations, managers, players, analysis, news, teams, featuring my own opinion.]]></itunes:summary>
+        <itunes:subtitle></itunes:subtitle>
+        <itunes:author>The Ramblings Of Josh</itunes:author>
+
+        <itunes:owner>
+            <itunes:email>Mahmoud.farg555@gmail.com</itunes:email>
+        </itunes:owner>
+
+        <itunes:image href="https://s3.castbox.fm/27/bf/61/0cd092496e818e98f882efb3e8.jpg"/>
+        <itunes:keywords>Sports,Football,Daily News</itunes:keywords>
+
+        
+        
+            
+        <itunes:category text="News">
+             <itunes:category text="Daily News"/>
+        </itunes:category>
+            
+        
+            
+        <itunes:category text="Sports">
+             <itunes:category text="Football"/>
+        </itunes:category>
+            
+        
+            
+        <itunes:category text="Sports"/>
+            
+        
+        
+
+        <itunes:explicit>no</itunes:explicit>
+
+        
+        <item>
+            <title>Introduction to Football Frenzy</title>
+            <description><![CDATA[  This is the introduction to the new podcast hosted by The Ramblings Of Josh. Listen NOW to find out the future content of this football-based podcast!  ]]></description>
+            <content:encoded><![CDATA[  This is the introduction to the new podcast hosted by The Ramblings Of Josh. Listen NOW to find out the future content of this football-based podcast!  ]]></content:encoded>
+            <itunes:summary>This is the introduction to the new podcast hosted by The Ramblings Of Josh. Listen NOW to find out the future content of this football-based podcast!</itunes:summary>
+            <itunes:image href="https://s3.castbox.fm/27/bf/61/0cd092496e818e98f882efb3e8.jpg"/>
+            <enclosure url="https://s3.castbox.fm/63/c6/b4/5d1178461da90ea75a800831f2.wav" type="audio/mp3" length="19777060"/>
+            <itunes:duration>00:01:52</itunes:duration>
+            <guid isPermaLink="false">album-fd07c3070966482e82ad49be8e72b0b6-91e64fb2b769454983c89c1925f31a1b</guid>
+            <pubDate>Sat, 04 Jan 2020 15:02:21 +0000</pubDate>
+            <castbox:tid>216816973</castbox:tid>
+            <castbox:episode_premium></castbox:episode_premium>
+            <itunes:explicit>no</itunes:explicit>
+            
+            <itunes:season>1</itunes:season>
+            
+        </item>
+        
+    </channel>
+</rss>
